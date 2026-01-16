@@ -1,0 +1,6 @@
+@EntityFrameworkCodeFirstDesign_HostAddress = http://localhost:5099
+
+GET {{EntityFrameworkCodeFirstDesign_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
